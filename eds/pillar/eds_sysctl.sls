@@ -1,0 +1,9 @@
+# Kernel parameters and the value each should have.
+eds_sysctl:
+  expected:
+    net.ipv4.ip_forward: '0'
+    net.ipv4.conf.all.accept_redirects: '0'
+    net.ipv4.conf.all.send_redirects: '0'
+    net.ipv4.tcp_syncookies: '1'
+    kernel.randomize_va_space: '2'
+    fs.suid_dumpable: '0'
